@@ -394,7 +394,7 @@ button { font: inherit; color: inherit; border: 0; background: none; padding: 0;
 }
 .review--read .review__text p + p { display: none; }
 .review--read .link-arrow { align-self: flex-start; }
-.review--read .pill { padding: 4px 10px; border: 0; }
+.review--read .pill, .review--full .pill { padding: 4px 10px; border: 0; }
 .review__author { display: flex; flex-direction: column; gap: 4px; margin-top: auto; }
 .review__name { font-weight: 700; }
 .review__position { font-size: 14px; line-height: 20px; }

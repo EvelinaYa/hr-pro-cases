@@ -1,13 +1,10 @@
 /* ===== Главная страница (main.html) — дополняет style.css ===== */
 
 /* Фон первого экрана: высота меняется по варианту, как в макетах */
-.home { --hero-bg-h: 786px; }
-.home[data-variant="2"] { --hero-bg-h: 727px; }
-.home[data-variant="3"] { --hero-bg-h: 619px; }
-
-.home-top {
-  background: url(../img/main/hero-bg.svg) top center / 1920px var(--hero-bg-h) no-repeat;
-}
+/* Рендер «Фон hero» из Figma (с размытием), у каждого варианта своя высота */
+.home-top { background: url(../img/main/hero-bg-1.jpg) top center / 1920px 786px no-repeat; }
+.home[data-variant="2"] .home-top { background-image: url(../img/main/hero-bg-2.jpg); background-size: 1920px 727px; }
+.home[data-variant="3"] .home-top { background-image: url(../img/main/hero-bg-3.jpg); background-size: 1920px 619px; }
 
 /* Шапка главной: телефон + кнопка */
 .header--home .header__nav { gap: 32px; }

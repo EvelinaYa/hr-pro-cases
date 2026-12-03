@@ -62,8 +62,8 @@
 .solutions__nav:hover { box-shadow: 0 0 20px rgba(164, 48, 90, .2); }
 .solutions__nav--prev { left: -1px; transform: rotate(180deg); }
 .solutions__nav--next { right: -1px; }
-.home[data-variant="2"] .solutions__nav--prev { left: 44px; }
-.home[data-variant="2"] .solutions__nav--next { right: 44px; }
+.home[data-variant="2"] .solutions__nav--prev { left: -1px; }
+.home[data-variant="2"] .solutions__nav--next { right: -1px; }
 
 /* Слайд: позиционирует JS (left/top + scale), анимация как на hrpro.directum.ru */
 .solution {
@@ -122,20 +122,8 @@
   width: 44px;
   height: 34px;
   border-radius: 0;
-  background: none;
+  background: url(../img/main/chevron-down.svg) center / 24px 24px no-repeat;
   box-shadow: none;
-  color: var(--accent);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-.home[data-variant="3"] .solutions__nav::before {
-  content: "";
-  width: 24px;
-  height: 24px;
-  background: currentColor;
-  -webkit-mask: url(../img/chevron-down.svg) center / 16.5px 9px no-repeat;
-          mask: url(../img/chevron-down.svg) center / 16.5px 9px no-repeat;
 }
 .home[data-variant="3"] .solutions__nav--prev { top: 0; transform: rotate(180deg); }
 .home[data-variant="3"] .solutions__nav--next { top: auto; bottom: 0; }
